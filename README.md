@@ -1,4 +1,4 @@
-# 📦 Telusko Trac – Product Management System
+# 📦 Sathvik Trac – Product Management System
 
 A full-stack Product Management and Inventory Tracking application built using **React, FastAPI, SQLAlchemy, and PostgreSQL**.
 
