@@ -222,5 +222,10 @@ It improves code reusability, reduces duplication, and makes testing easier.
 
 Modern FastAPI code commonly uses Annotated with Depends().
 
+username
+fastapi_db_f6me_user
+password
+tTMBZByHT0IQgBjgoKRVXcSwpOxFSMoi
 
-
+internal
+postgresql://fastapi_db_f6me_user:tTMBZByHT0IQgBjgoKRVXcSwpOxFSMoi@dpg-dcf6ig8473hc739kcq80-a/fastapi_db_f6me
