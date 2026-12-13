@@ -3,8 +3,12 @@ import axios from "axios";
 import "./App.css";
 import TaglineSection from "./TaglineSection";
 
+// const api = axios.create({
+//   baseURL: "http://localhost:8000",
+// });
+const API_URL = import.meta.env.VITE_API_URL;
 const api = axios.create({
-  baseURL: "http://localhost:8000",
+  baseURL: API_URL,
 });
 
 function App() {
