@@ -6,7 +6,7 @@ import TaglineSection from "./TaglineSection";
 // const api = axios.create({
 //   baseURL: "http://localhost:8000",
 // });
-const API_URL = import.meta.env.VITE_API_URL;
+const API_URL = process.env.REACT_APP_API_URL;
 const api = axios.create({
   baseURL: API_URL,
 });
